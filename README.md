@@ -1,16 +1,20 @@
 ## Hi there 👋
 
-<!--
-**patilvibhavari/patilvibhavari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there! 👋 I'm Vibhavari Patil
 
-Here are some ideas to get you started:
+🎓 BTech CSE & AI Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Aspiring Software Developer
+
+🌱 Currently Learning:
+- HTML
+- CSS
+- JavaScript
+- Artificial Intelligence
+
+🚀 I love building creative projects and exploring new technologies.
+
+### Let's Connect!
+Always excited to learn, grow and collaborate!
+
+
