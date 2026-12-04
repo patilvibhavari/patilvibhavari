@@ -9,5 +9,10 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ---
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=patilvibhavari&show_icons=true&theme=radical)
+
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=patilvibhavari&layout=compact&theme=radical)
 [![](https://komarev.com/ghpvc/?username=Patilvibhavari&icon=0&color=0)](https://visitcount.itsvg.in)
 
